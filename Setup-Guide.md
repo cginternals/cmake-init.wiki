@@ -140,19 +140,19 @@ To find the project dependencies, add the following lines to ```.localconfig/def
 
 ```
 # cpplocate
-export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/workspace/projects/cginternals/cpplocate"
+export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/projects/cginternals/cpplocate"
 
 # cppassist
-export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/workspace/projects/cginternals/cppassist"
+export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/projects/cginternals/cppassist"
 
 # cppexpose
-export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/workspace/projects/cginternals/cppexpose"
+export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/projects/cginternals/cppexpose"
 
 # glm
-export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/workspace/projects/glm"
+export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/projects/glm"
 
 # glfw
-export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/workspace/projects/glfw"
+export CMAKE_PREFIX_PATH="${CMAKE_PREFIX_PATH}:/projects/glfw"
 ```
 
 In the case of the CG Internals middleware, lot of projects depend on one another,
